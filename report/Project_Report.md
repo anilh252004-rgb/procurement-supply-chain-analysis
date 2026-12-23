@@ -6,7 +6,7 @@
 
 ## 1. Executive Summary
 
-This project plans a skincare campaign for a fictional beauty brand, using simulated data. Skincare was the largest product group in 2026, with 41.8% of revenue. However, the 12 campaign products have only 393 units in stock, and eight may sell out before new stock arrives.
+This project plans a skincare campaign for Sapinelle, a fictional beauty brand, using simulated data. Skincare was the largest product group in 2026, with 41.8% of revenue. However, the 12 campaign products have only 393 units in stock, and eight may sell out before new stock arrives.
 
 The plan is to order 878 units from two suppliers on January 4, 2027, and launch the campaign on February 22. The campaign targets 571 units, 20% more than in the same period of 2026. The total budget is 1,403.21, or 15.2% of target revenue.
 
@@ -14,7 +14,7 @@ The plan is to order 878 units from two suppliers on January 4, 2027, and launch
 
 ### The company and its suppliers
 
-The company is a fictional beauty brand with 100 skincare, haircare, and cosmetics products. It owns the brand but not a factory. Five suppliers work as contract manufacturers and make the finished products.
+Sapinelle is a fictional beauty brand with 100 skincare, haircare, and cosmetics products. It owns the brand but not a factory. Five suppliers work as contract manufacturers and make the finished products.
 
 | Task | The company (brand owner) | Suppliers (contract manufacturers) |
 |---|---|---|

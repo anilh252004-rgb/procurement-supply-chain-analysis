@@ -2,7 +2,7 @@
 
 > **Simulated data - portfolio project.** The company, products, and campaign are fictional.
 
-This project plans a skincare campaign for a beauty brand that has no factory and buys finished products from contract manufacturers. It answers three purchasing questions: what to order, from whom, and when.
+This project plans a skincare campaign for Sapinelle, a fictional beauty brand that has no factory and buys finished products from contract manufacturers. It answers three purchasing questions: what to order, from whom, and when.
 
 ## Results
 
@@ -19,6 +19,7 @@ This project plans a skincare campaign for a beauty brand that has no factory an
 | `report/` | Full report, charts, and slides |
 | `data/` | Simulated data, product names, and order plan |
 | `images/` | Illustrations of the fictional products |
+| `brand/` | Fictional Sapinelle logo and decorations |
 
 ## My role and AI use
 
