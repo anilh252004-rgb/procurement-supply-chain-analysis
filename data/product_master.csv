@@ -1,0 +1,101 @@
+SKU,Product code,Product name,Product type
+SKU0,HAR-000,Daily Shampoo,haircare
+SKU1,SKN-001,Cream Cleanser,skincare
+SKU2,HAR-002,Moisture Shampoo,haircare
+SKU3,SKN-003,Micellar Water,skincare
+SKU4,SKN-004,Makeup Cleansing Balm,skincare
+SKU5,HAR-005,Volume Shampoo,haircare
+SKU6,SKN-006,Cleansing Oil,skincare
+SKU7,COS-007,Matte Lipstick,cosmetics
+SKU8,COS-008,Satin Lipstick,cosmetics
+SKU9,SKN-009,Exfoliating Face Scrub,skincare
+SKU10,SKN-010,Calming Face Mist,skincare
+SKU11,SKN-011,Moisture Boost Serum,skincare
+SKU12,HAR-012,Anti-Dandruff Shampoo,haircare
+SKU13,SKN-013,Firming Face Serum,skincare
+SKU14,SKN-014,Overnight Face Cream,skincare
+SKU15,SKN-015,Daily Body Lotion,skincare
+SKU16,SKN-016,Hydrating Toner,skincare
+SKU17,COS-017,Liquid Lipstick,cosmetics
+SKU18,HAR-018,Color Care Shampoo,haircare
+SKU19,SKN-019,Night Repair Serum,skincare
+SKU20,SKN-020,Facial Oil,skincare
+SKU21,COS-021,Lip Gloss,cosmetics
+SKU22,HAR-022,Clarifying Shampoo,haircare
+SKU23,COS-023,Lip Tint,cosmetics
+SKU24,HAR-024,Dry Shampoo Spray,haircare
+SKU25,HAR-025,2-in-1 Shampoo,haircare
+SKU26,HAR-026,Daily Conditioner,haircare
+SKU27,COS-027,Lip Liner,cosmetics
+SKU28,COS-028,Liquid Foundation,cosmetics
+SKU29,COS-029,Cushion Foundation,cosmetics
+SKU30,HAR-030,Moisture Conditioner,haircare
+SKU31,SKN-031,Rich Face Cream,skincare
+SKU32,SKN-032,Water Gel Moisturizer,skincare
+SKU33,COS-033,Powder Foundation,cosmetics
+SKU34,SKN-034,Gentle Foam Cleanser,skincare
+SKU35,COS-035,BB Cream,cosmetics
+SKU36,SKN-036,Soothing Gel,skincare
+SKU37,SKN-037,Sheet Mask Set,skincare
+SKU38,COS-038,Concealer Stick,cosmetics
+SKU39,SKN-039,Overnight Sleeping Mask,skincare
+SKU40,SKN-040,Peel-Off Mask,skincare
+SKU41,SKN-041,Eye Gel Patches,skincare
+SKU42,SKN-042,Tinted Sunscreen SPF 30,skincare
+SKU43,HAR-043,Volume Conditioner,haircare
+SKU44,COS-044,Face Primer,cosmetics
+SKU45,HAR-045,Color Care Conditioner,haircare
+SKU46,HAR-046,Leave-In Conditioner,haircare
+SKU47,SKN-047,Daily Face Wash,skincare
+SKU48,HAR-048,Repair Hair Mask,haircare
+SKU49,COS-049,Loose Setting Powder,cosmetics
+SKU50,COS-050,Pressed Powder,cosmetics
+SKU51,HAR-051,Deep Moisture Hair Mask,haircare
+SKU52,SKN-052,Light Day Moisturizer,skincare
+SKU53,SKN-053,Oil-Control Face Gel,skincare
+SKU54,HAR-054,Shine Hair Oil,haircare
+SKU55,HAR-055,Hair Repair Serum,haircare
+SKU56,SKN-056,Renewal Eye Cream,skincare
+SKU57,HAR-057,Scalp Serum,haircare
+SKU58,SKN-058,Sunscreen Stick SPF 50,skincare
+SKU59,COS-059,Setting Spray,cosmetics
+SKU60,SKN-060,After-Sun Gel,skincare
+SKU61,HAR-061,Scalp Scrub,haircare
+SKU62,COS-062,Cream Blush,cosmetics
+SKU63,SKN-063,Hand Cream,skincare
+SKU64,SKN-064,Bright Glow Serum,skincare
+SKU65,SKN-065,Foot Cream,skincare
+SKU66,SKN-066,Body Scrub,skincare
+SKU67,SKN-067,Daily Sunscreen SPF 50,skincare
+SKU68,HAR-068,Heat Protection Spray,haircare
+SKU69,SKN-069,Body Butter,skincare
+SKU70,HAR-070,Detangling Spray,haircare
+SKU71,COS-071,Powder Blush,cosmetics
+SKU72,COS-072,Bronzer,cosmetics
+SKU73,COS-073,Highlighter,cosmetics
+SKU74,HAR-074,Texture Spray,haircare
+SKU75,SKN-075,Clay Face Mask,skincare
+SKU76,HAR-076,Strong Hold Hairspray,haircare
+SKU77,HAR-077,Flexible Hairspray,haircare
+SKU78,HAR-078,Styling Gel,haircare
+SKU79,HAR-079,Matte Hair Clay,haircare
+SKU80,SKN-080,Shower Gel,skincare
+SKU81,HAR-081,Classic Pomade,haircare
+SKU82,SKN-082,Spot Care Gel,skincare
+SKU83,HAR-083,Styling Wax,haircare
+SKU84,HAR-084,Curl Cream,haircare
+SKU85,COS-085,Eyeshadow Palette,cosmetics
+SKU86,SKN-086,Lip Care Balm,skincare
+SKU87,HAR-087,Volume Mousse,haircare
+SKU88,COS-088,Liquid Eyeliner,cosmetics
+SKU89,COS-089,Eyeliner Pencil,cosmetics
+SKU90,SKN-090,Neck Cream,skincare
+SKU91,COS-091,Volume Mascara,cosmetics
+SKU92,COS-092,Waterproof Mascara,cosmetics
+SKU93,HAR-093,Smoothing Cream,haircare
+SKU94,COS-094,Eyebrow Pencil,cosmetics
+SKU95,HAR-095,Hair Tonic,haircare
+SKU96,COS-096,Eyebrow Gel,cosmetics
+SKU97,HAR-097,Hair Perfume Mist,haircare
+SKU98,SKN-098,Face Essence,skincare
+SKU99,HAR-099,Split-End Balm,haircare

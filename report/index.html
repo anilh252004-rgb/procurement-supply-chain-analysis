@@ -1,0 +1,724 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Project Report: Q1/2027 Campaign Plan</title><link rel="stylesheet" href="../style.css"></head><body><main class="w doc"><p><a href="../index.html">Back to the project page</a></p><h1
+id="procurement--supply-chain-analysis-q12027-campaign-plan">Procurement
+&amp; Supply Chain Analysis: Q1/2027 Campaign Plan</h1>
+<blockquote>
+<p><strong>Simulated data - portfolio project.</strong> The company,
+products, campaign, and targets are fictional. This report does not
+describe real business results.</p>
+</blockquote>
+<p><strong>Prepared by:</strong> Purchasing Officer and Data Analyst
+(simulated roles), with support from AI tools</p>
+<h2 id="1-executive-summary">1. Executive Summary</h2>
+<p>This project plans a skincare campaign for a fictional beauty brand,
+using simulated data. Skincare was the largest product group in 2026,
+with 41.8% of revenue. However, the 12 campaign products have only 393
+units in stock, and eight may sell out before new stock arrives.</p>
+<p>The plan is to order 878 units from two suppliers on January 4, 2027,
+and launch the campaign on February 22. The campaign targets 571 units,
+20% more than in the same period of 2026. The total budget is 1,403.21,
+or 15.2% of target revenue.</p>
+<h2 id="2-business-context-and-objectives">2. Business Context and
+Objectives</h2>
+<h3 id="the-company-and-its-suppliers">The company and its
+suppliers</h3>
+<p>The company is a fictional beauty brand with 100 skincare, haircare,
+and cosmetics products. It owns the brand but not a factory. Five
+suppliers work as contract manufacturers and make the finished
+products.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Task</th>
+<th>The company (brand owner)</th>
+<th>Suppliers (contract manufacturers)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Product range and brand</td>
+<td>Decides what to sell</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Quality</td>
+<td>Sets the defect limit, approves samples, and inspects
+deliveries</td>
+<td>Make products within the limit</td>
+</tr>
+<tr>
+<td>Production</td>
+<td>Tells suppliers how many units it needs</td>
+<td>Make the finished products</td>
+</tr>
+<tr>
+<td>Purchasing</td>
+<td>Compares suppliers and issues purchase orders</td>
+<td>Confirm price, quantity, and delivery date</td>
+</tr>
+<tr>
+<td>Stock and sales</td>
+<td>Holds the stock and sells to customers</td>
+<td>-</td>
+</tr>
+</tbody>
+</table></div>
+<p>The company buys finished products because it has no factory. Its
+work is to choose the right supplier, check quality, and keep enough
+stock. This model avoids the cost of a factory, but the company depends
+on its suppliers for quality and delivery.</p>
+<p><strong>This model is an assumption.</strong> The source file does
+not explain the relationship. It links each product to one supplier and
+gives a supplier lead time, a manufacturing time, and a shipping time.
+These details fit outsourced production.</p>
+<p><strong>The two campaign suppliers</strong></p>
+<ul>
+<li><strong>Supplier 1</strong> made all 12 campaign products in 2026.
+It keeps seven of them, including the six hero products.</li>
+<li><strong>Supplier 4</strong> already makes four other skincare
+products for the company. It takes over five supporting products, so the
+company must approve samples first.</li>
+</ul>
+<h3 id="the-problem-and-the-objectives">The problem and the
+objectives</h3>
+<p>The company wants to run a skincare campaign in Q1/2027. Stock is
+low, and suppliers differ in quality, speed, and cost. The purchasing
+team must decide what to order, from whom, and when.</p>
+<p>This report answers four questions:</p>
+<ol type="1">
+<li>Which products should the campaign promote?</li>
+<li>Which suppliers should provide them?</li>
+<li>How many units should the company order, and when can the campaign
+start?</li>
+<li>What are the main risks, and how can the company reduce them?</li>
+</ol>
+<p>The campaign aims to sell 571 units from February 22 to March 31,
+2027. This is 20% more than the 476 units sold in the same period of
+2026.</p>
+<h2 id="3-data-source-simulation-method-and-assumptions">3. Data Source,
+Simulation Method, and Assumptions</h2>
+<h3 id="data-source">Data source</h3>
+<p>The source is a public dataset, <a
+href="https://www.kaggle.com/datasets/harshsingh2209/supply-chain-analysis">Supply
+Chain Analysis on Kaggle</a> (by Harsh Singh, license CC0: Public
+Domain, checked on December 23, 2026).</p>
+<p>The source file has 100 rows (one for each product) and 24 columns.
+It has no dates, no currency, and no product names. The source file was
+not changed.</p>
+<h3 id="simulation-method">Simulation method</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What was done</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Source figures were treated as full-year totals for 2026</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Units sold, revenue, order quantities, production volumes, and costs
+were split into 12 months</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Price, supplier, location, and other fixed details stayed the same
+for each product</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Other numeric columns, such as defect rates and lead times, vary by
+up to 15% around the source value</td>
+</tr>
+<tr>
+<td>5</td>
+<td>A simulated year, 2025, was added at a level about 5% lower than
+2026</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Fictional product names and codes were added</td>
+</tr>
+</tbody>
+</table></div>
+<p>The final file has 2,400 rows: 100 products x 24 months. It has no
+blank cells and no duplicate product-month pairs. The 2026 totals match
+the source: 46,099 units sold and 577,604.86 in revenue (a rounding
+difference of 0.04).</p>
+<h3 id="main-assumptions">Main assumptions</h3>
+<ul>
+<li><strong>Seasonality:</strong> skincare and cosmetics sell more in
+November and December, and haircare sells more in June and July. These
+patterns were chosen for the simulation.</li>
+<li><strong>Growth:</strong> the increase of about 5% from 2025 to 2026
+is not a finding.</li>
+<li><strong>Time units:</strong> lead times and shipping times are in
+days.</li>
+<li><strong>Lead time:</strong> <code>Lead time</code> and
+<code>Lead times</code> are separate columns in the source. This report
+uses <code>Lead time</code> as the supplier's lead time.</li>
+</ul>
+<p>All analysis below uses 2026 data only.</p>
+<h2 id="4-company-roles-and-responsibilities">4. Company Roles and
+Responsibilities</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Position</th>
+<th>Main responsibility</th>
+<th>Main KPI</th>
+<th>Played by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Director</td>
+<td>Approves the goal and the budget</td>
+<td>Costs as % of revenue</td>
+<td>AI (Claude)</td>
+</tr>
+<tr>
+<td>Purchasing Officer</td>
+<td>Evaluates suppliers and plans orders</td>
+<td>Supplier defect rate, <code>Lead time</code></td>
+<td><strong>Me</strong></td>
+</tr>
+<tr>
+<td>Production Manager</td>
+<td>Agrees production volume and time with suppliers</td>
+<td><code>Manufacturing lead time</code></td>
+<td>AI (Claude)</td>
+</tr>
+<tr>
+<td>Quality Control (QC) Manager</td>
+<td>Tracks defects and inspections</td>
+<td>Average defect rate</td>
+<td>AI (Claude)</td>
+</tr>
+<tr>
+<td>Warehouse &amp; Logistics Manager</td>
+<td>Controls stock and shipping</td>
+<td>Products with low stock</td>
+<td>AI (Claude)</td>
+</tr>
+<tr>
+<td>Marketing &amp; Sales Manager</td>
+<td>Chooses products, customers, and message</td>
+<td>Units sold</td>
+<td>AI (Claude)</td>
+</tr>
+<tr>
+<td>Data Analyst</td>
+<td>Checks data and reports KPIs</td>
+<td>Data checks passed</td>
+<td><strong>Me</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>My work:</strong> I compared the suppliers in an Excel
+PivotTable, set the 2.30% defect target, chose the campaign, and decided
+to use two suppliers. <strong>AI support:</strong> simulated the data,
+calculated the order plan, built the charts and the web dashboard, and
+drafted this report.</p>
+<h2 id="5-key-findings">5. Key Findings</h2>
+<h3 id="finding-1-skincare-is-the-largest-product-group">Finding 1:
+Skincare is the largest product group</h3>
+<p>Skincare brought in 241,628.17, or 41.8% of 2026 revenue. It was the
+largest group in every month.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Product type</th>
+<th>Products</th>
+<th>Revenue</th>
+<th>Share</th>
+<th>Average defect rate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Skincare</td>
+<td>40</td>
+<td>241,628.17</td>
+<td>41.8%</td>
+<td>2.29%</td>
+</tr>
+<tr>
+<td>Haircare</td>
+<td>34</td>
+<td>174,455.42</td>
+<td>30.2%</td>
+<td>2.47%</td>
+</tr>
+<tr>
+<td>Cosmetics</td>
+<td>26</td>
+<td>161,521.27</td>
+<td>28.0%</td>
+<td>1.92%</td>
+</tr>
+</tbody>
+</table></div>
+<p><img src="charts/01_monthly_revenue.png"
+alt="Monthly revenue by product type in 2026" /></p>
+<h3 id="finding-2-quality-checks-need-attention">Finding 2: Quality
+checks need attention</h3>
+<p>The average defect rate was 2.25%. Of 1,200 monthly inspection
+results, 597 were "Pass", 300 were "Fail", and 303 were "Pending". The
+simulation linked these results to defect rates, so they show the size
+of the task, not a real cause.</p>
+<h3 id="finding-3-stock-is-low-for-many-products">Finding 3: Stock is
+low for many products</h3>
+<p>In December 2026, 16 of 100 products had a stock level of 10 or less.
+The 12 campaign products had 393 units in stock, but they sold 1,206
+units in Q1/2026.</p>
+<h2 id="6-supplier-performance-analysis">6. Supplier Performance
+Analysis</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Supplier</th>
+<th>Average defect rate</th>
+<th>Average <code>Lead time</code></th>
+<th><code>Costs</code> as % of revenue</th>
+<th>Share of revenue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supplier 1</td>
+<td><strong>1.80%</strong></td>
+<td><strong>14.57</strong></td>
+<td>9.85%</td>
+<td>27.3%</td>
+</tr>
+<tr>
+<td>Supplier 2</td>
+<td>2.34%</td>
+<td>18.17</td>
+<td>9.03%</td>
+<td>21.7%</td>
+</tr>
+<tr>
+<td>Supplier 3</td>
+<td>2.46%</td>
+<td>19.76</td>
+<td><strong>7.19%</strong></td>
+<td>16.9%</td>
+</tr>
+<tr>
+<td>Supplier 4</td>
+<td>2.33%</td>
+<td>15.15</td>
+<td>10.86%</td>
+<td>15.0%</td>
+</tr>
+<tr>
+<td>Supplier 5</td>
+<td>2.59%</td>
+<td>17.88</td>
+<td>8.74%</td>
+<td>19.1%</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Bold = best result in the column.</em></p>
+<p><img src="charts/02_supplier_defects.png"
+alt="Average defect rate by supplier in 2026" /></p>
+<p><strong>No supplier is best in every area.</strong></p>
+<ul>
+<li><strong>Supplier 1</strong> has the lowest defect rate and the
+shortest lead time. However, its cost ratio is the second highest.</li>
+<li><strong>Supplier 3</strong> has the lowest cost ratio, but the
+longest lead time. Its defect rate is above the 2.30% target.</li>
+<li><strong>Supplier 5</strong> has the highest defect rate. It must cut
+this rate by about 11% to reach the target.</li>
+</ul>
+<p><strong>Skincare only.</strong> The campaign sells skincare, so the
+two chosen suppliers were also compared on skincare products alone.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Skincare products</th>
+<th>Supplier 1</th>
+<th>Supplier 4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Average defect rate</td>
+<td>1.66%</td>
+<td>1.97%</td>
+</tr>
+<tr>
+<td>Average <code>Lead time</code></td>
+<td>12.99</td>
+<td>18.46</td>
+</tr>
+<tr>
+<td><code>Costs</code> as % of revenue</td>
+<td>9.54%</td>
+<td>7.44%</td>
+</tr>
+</tbody>
+</table></div>
+<p>These are the only two skincare suppliers under the 2.30% target.</p>
+<p><strong>Decision:</strong> Supplier 1 keeps the six hero products and
+one supporting product. Supplier 4 provides five supporting products, or
+23.5% of the units ordered. This reduces dependence on one supplier. The
+trade-off is a longer lead time.</p>
+<h2 id="7-q12027-campaign-plan">7. Q1/2027 Campaign Plan</h2>
+<p><strong>Campaign name:</strong> Healthy Skin Reset
+<strong>Dates:</strong> February 22 to March 31, 2027 <strong>Main
+message:</strong> "Reset your routine. Feel good in your skin."</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Goal</th>
+<th>2026 baseline</th>
+<th>Target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Units sold in the campaign period</td>
+<td>476</td>
+<td>571 (+20%)</td>
+</tr>
+<tr>
+<td>Revenue in the campaign period</td>
+<td>7,709.83</td>
+<td>9,251.79 (+20%)</td>
+</tr>
+<tr>
+<td>Defect rate of each campaign product</td>
+<td>0.10% to 2.25%</td>
+<td>2.30% or lower</td>
+</tr>
+<tr>
+<td>Stock-outs of hero products</td>
+<td>Not measured</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>The +20% target is a planning assumption, not a forecast.</p>
+<p><strong>Products.</strong> The campaign includes 12 skincare products
+with an average defect rate of 1.11%. This rate comes from Supplier 1's
+history. Six of them are hero products, with 2026 revenue above 7,000
+and a defect rate below 1.50%:</p>
+<ul>
+<li>Daily Sunscreen SPF 50 (SKN-067)</li>
+<li>Gentle Foam Cleanser (SKN-034)</li>
+<li>Overnight Face Cream (SKN-014)</li>
+<li>Bright Glow Serum (SKN-064)</li>
+<li>Oil-Control Face Gel (SKN-053)</li>
+<li>Daily Face Wash (SKN-047)</li>
+</ul>
+<p><strong>Customers.</strong> Men are the primary audience, because
+they bring in 30.9% of revenue from the 12 products. No group has a
+majority, so the message includes all customers.</p>
+<p><strong>Timeline</strong></p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Action</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>By January 3</td>
+<td>Approve orders, budget, and Supplier 4 samples</td>
+<td>Director, Purchasing, QC</td>
+</tr>
+<tr>
+<td>January 4</td>
+<td>Issue purchase orders</td>
+<td>Purchasing</td>
+</tr>
+<tr>
+<td>January 26 - February 17</td>
+<td>Receive and inspect nine products</td>
+<td>Warehouse, QC</td>
+</tr>
+<tr>
+<td>February 19</td>
+<td>Make the go/no-go decision</td>
+<td>Purchasing, Director</td>
+</tr>
+<tr>
+<td>February 22 - March 31</td>
+<td>Run the campaign</td>
+<td>Marketing</td>
+</tr>
+<tr>
+<td>March 8 - 14</td>
+<td>Review sales and adjust the plan</td>
+<td>Marketing, Director</td>
+</tr>
+</tbody>
+</table></div>
+<p>The tenth product, Renewal Eye Cream (SKN-056), is due on February
+25. Its current stock should last until about March 28.</p>
+<h2 id="8-purchasing-inventory-and-budget-plan">8. Purchasing,
+Inventory, and Budget Plan</h2>
+<h3 id="why-the-campaign-starts-in-late-february">Why the campaign
+starts in late February</h3>
+<p>New stock takes 36 days on average, from 22 to 52 days by product. If
+demand stays at the 2026 level, eight products may sell out before new
+stock arrives. The estimated shortage is 313 units, or 4,063.71 in
+revenue.</p>
+<p><img src="charts/03_units_short.png"
+alt="Estimated units short before new stock arrives" /></p>
+<h3 id="order-plan">Order plan</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Product</th>
+<th>Supplier</th>
+<th>Stock</th>
+<th>Arrival</th>
+<th>Order quantity</th>
+<th>Estimated spend</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Overnight Face Cream (SKN-014)</td>
+<td>Supplier 1</td>
+<td>46</td>
+<td>Feb 17</td>
+<td>97</td>
+<td>161.53</td>
+</tr>
+<tr>
+<td>Gentle Foam Cleanser (SKN-034)</td>
+<td>Supplier 1</td>
+<td>1</td>
+<td>Jan 26</td>
+<td>136</td>
+<td>153.56</td>
+</tr>
+<tr>
+<td>Daily Face Wash (SKN-047)</td>
+<td>Supplier 1</td>
+<td>4</td>
+<td>Feb 12</td>
+<td>174</td>
+<td>104.98</td>
+</tr>
+<tr>
+<td>Light Day Moisturizer (SKN-052)</td>
+<td>Supplier 1</td>
+<td>66</td>
+<td>Feb 11</td>
+<td>159</td>
+<td>131.86</td>
+</tr>
+<tr>
+<td>Oil-Control Face Gel (SKN-053)</td>
+<td>Supplier 1</td>
+<td>99</td>
+<td>No order</td>
+<td>0</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>Bright Glow Serum (SKN-064)</td>
+<td>Supplier 1</td>
+<td>83</td>
+<td>No order</td>
+<td>0</td>
+<td>0.00</td>
+</tr>
+<tr>
+<td>Daily Sunscreen SPF 50 (SKN-067)</td>
+<td>Supplier 1</td>
+<td>12</td>
+<td>Feb 3</td>
+<td>106</td>
+<td>90.62</td>
+</tr>
+<tr>
+<td>Daily Body Lotion (SKN-015)</td>
+<td>Supplier 4</td>
+<td>10</td>
+<td>Feb 7</td>
+<td>94</td>
+<td>20.72</td>
+</tr>
+<tr>
+<td>Hydrating Toner (SKN-016)</td>
+<td>Supplier 4</td>
+<td>2</td>
+<td>Feb 13</td>
+<td>49</td>
+<td>106.29</td>
+</tr>
+<tr>
+<td>Renewal Eye Cream (SKN-056)</td>
+<td>Supplier 4</td>
+<td>24</td>
+<td>Feb 25</td>
+<td>6</td>
+<td>6.05</td>
+</tr>
+<tr>
+<td>Clay Face Mask (SKN-075)</td>
+<td>Supplier 4</td>
+<td>17</td>
+<td>Feb 12</td>
+<td>16</td>
+<td>18.41</td>
+</tr>
+<tr>
+<td>Lip Care Balm (SKN-086)</td>
+<td>Supplier 4</td>
+<td>29</td>
+<td>Feb 16</td>
+<td>41</td>
+<td>19.04</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td><strong>393</strong></td>
+<td></td>
+<td><strong>878</strong></td>
+<td><strong>813.06</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Order quantity = demand from arrival to March 31 + safety
+stock - stock left at arrival.</strong> Safety stock covers 14 days of
+campaign demand.</p>
+<h3 id="budget">Budget</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Amount</th>
+<th>Share</th>
+<th>How it is calculated</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Purchasing</td>
+<td>813.06</td>
+<td>57.9%</td>
+<td>Order quantity x 2026 costs per unit produced</td>
+</tr>
+<tr>
+<td>Marketing</td>
+<td>462.59</td>
+<td>33.0%</td>
+<td>5% of target revenue (assumed)</td>
+</tr>
+<tr>
+<td>Contingency</td>
+<td>127.56</td>
+<td>9.1%</td>
+<td>10% of purchasing and marketing (assumed)</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>1,403.21</strong></td>
+<td><strong>100%</strong></td>
+<td>15.2% of target revenue</td>
+</tr>
+</tbody>
+</table></div>
+<p><img src="charts/04_budget.png"
+alt="Campaign budget by category" /></p>
+<p>Supplier 4's prices are not known. The purchasing budget uses the
+same cost per unit for both suppliers.</p>
+<h2 id="9-risks-and-mitigation">9. Risks and Mitigation</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Why it matters</th>
+<th>Mitigation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New supplier for five products</td>
+<td>Supplier 4 has not made these products before</td>
+<td>Approve samples before ordering. If they are not approved by January
+3, order all products from Supplier 1.</td>
+</tr>
+<tr>
+<td>Tet holiday</td>
+<td>Tet begins on February 6, 2027. Seven products are due between
+February 7 and February 17.</td>
+<td>Get holiday closing dates in writing before January 4</td>
+</tr>
+<tr>
+<td>Stock-outs before the launch</td>
+<td>Eight products may sell out</td>
+<td>Ask for faster or partial delivery of the products with the largest
+shortages</td>
+</tr>
+<tr>
+<td>Dependence on Supplier 1</td>
+<td>It provides 76.5% of the units ordered and all hero products</td>
+<td>Review Supplier 4's results before giving it more volume</td>
+</tr>
+<tr>
+<td>Defects close to the limit</td>
+<td>Daily Body Lotion is at 2.25% and Light Day Moisturizer at
+2.11%</td>
+<td>Inspect these products first. Hold any batch above 2.30%.</td>
+</tr>
+<tr>
+<td>Demand below target</td>
+<td>The +20% uplift is an assumption</td>
+<td>Review sales in March and reduce April orders if stock is high</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="10-recommendations-and-limitations">10. Recommendations and
+Limitations</h2>
+<h3 id="recommendations">Recommendations</h3>
+<ol type="1">
+<li><strong>Approve the order of 878 units by January 3.</strong> A
+delay can move the launch, because new stock takes 36 days on
+average.</li>
+<li><strong>Approve Supplier 4's samples and confirm Tet closing dates
+before ordering.</strong> If the samples are not approved by January 3,
+Supplier 1 should take all orders.</li>
+<li><strong>Hold any batch with a defect rate above 2.30%.</strong>
+Defects can lead to extra costs and lost sales.</li>
+<li><strong>Review sales on March 8-14 and adjust the April
+orders.</strong> The +20% target is an assumption, so the company should
+check it against real demand.</li>
+</ol>
+<h3 id="limitations">Limitations</h3>
+<ul>
+<li><strong>Simulated data.</strong> Monthly patterns, growth, and
+product names are not real.</li>
+<li><strong>No on-time delivery data.</strong> The file has no promised
+or actual delivery dates, so on-time, in-full delivery (OTIF) cannot be
+measured.</li>
+<li><strong>Unclear costs.</strong> The source does not define
+<code>Costs</code>. The cost ratio compares suppliers, but it does not
+show profit.</li>
+<li><strong>Price and revenue do not match.</strong> Price x units sold
+is about four times the revenue in the source file. The figures were
+kept unchanged.</li>
+<li><strong>Small groups.</strong> Each supplier has 15 to 27 products,
+so small differences may not be meaningful.</li>
+<li><strong>Missing purchasing information.</strong> Open orders,
+supplier capacity, minimum order quantities, and Supplier 4's prices are
+unknown.</li>
+<li><strong>Tet risk.</strong> It applies only if the company or its
+suppliers close for the holiday. The source file lists locations in
+India.</li>
+</ul>
+</main></body></html>
