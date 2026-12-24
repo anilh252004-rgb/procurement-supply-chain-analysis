@@ -21,6 +21,10 @@ This project plans a skincare campaign for Sapinelle, a fictional beauty brand t
 | `images/` | Illustrations of the fictional products |
 | `brand/` | Fictional Sapinelle logo and decorations |
 
+**Author:** Huỳnh Bội Ngọc (Anil)
+
+**Website:** https://anilh252004-rgb.github.io/procurement-supply-chain-analysis/
+
 ## My role and AI use
 
 I worked as the Purchasing Officer and Data Analyst. I compared the suppliers in Excel, set the defect target, and chose the campaign and suppliers. AI tools simulated the data, calculated the order plan, built the charts, dashboard, and project page, and drafted the report and slides.

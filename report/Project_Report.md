@@ -2,7 +2,7 @@
 
 > **Simulated data - portfolio project.** The company, products, campaign, and targets are fictional. This report does not describe real business results.
 
-**Prepared by:** Purchasing Officer and Data Analyst (simulated roles), with support from AI tools
+**Prepared by:** Huỳnh Bội Ngọc, Purchasing Officer and Data Analyst (simulated roles), with support from AI tools
 
 ## 1. Executive Summary
 
