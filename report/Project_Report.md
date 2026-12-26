@@ -28,6 +28,19 @@ The company buys finished products because it has no factory. Its work is to cho
 
 **This model is an assumption.** The source file does not explain the relationship. It links each product to one supplier and gives a supplier lead time, a manufacturing time, and a shipping time. These details fit outsourced production.
 
+**Real companies that outsource production**
+
+Sapinelle is fictional, but many real companies use a similar model.
+
+| Company | Products | How production works | Source |
+|---|---|---|---|
+| Nike | Footwear and apparel | Independent contract manufacturers make nearly all products. Factories in Vietnam made about 52% of NIKE Brand footwear in fiscal 2026. | [Nike 10-K, fiscal 2026](https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000088/nke-20260531.htm) |
+| e.l.f. Beauty | Cosmetics | The company relies on third-party manufacturers, mainly in China. | [e.l.f. Beauty 10-K, fiscal 2026](https://www.sec.gov/Archives/edgar/data/0001600033/000160003326000020/elf-20260331.htm) |
+| Coolmate | Clothing (Vietnam) | Its own team designs products. Smaller factories make test orders, and larger factories increase production. | [Vietcetera interview, 2026](https://vietcetera.com/en/coolmate-ceo-pham-chi-nhu-building-a-national-brand-means-looking-beyond-branding) |
+| Saigon Co.op | Retail private labels (Vietnam) | More than 100 Vietnamese producers supply its private-label products. | [Nhan Dan, sponsored article, 2026](https://nhandan.vn/hang-nhan-rieng-coop-them-gia-tri-cho-gio-hang-viet-post991053.html) |
+
+Sources were checked on December 24-26, 2026. These companies are examples only. They have no connection to this project.
+
 **The two campaign suppliers**
 
 - **Supplier 1** made all 12 campaign products in 2026. It keeps seven of them, including the six hero products.
